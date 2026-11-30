@@ -2754,9 +2754,9 @@ export const dataValfex = [
     unit: "шт",
     category: "trubaNK",
     categoryName: "Труба НК",
-    allResidual: 10,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: 176,
