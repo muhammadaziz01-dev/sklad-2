@@ -299,7 +299,7 @@ export const dataValfex = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 2760,
+    allResidual: 2360,
     residualValue: "",
     isActive: true,
   },
