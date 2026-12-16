@@ -2934,7 +2934,7 @@ export const dataRTPAdir = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 216,
+    allResidual: 144,
     residualValue: "",
     isActive: true,
   },
