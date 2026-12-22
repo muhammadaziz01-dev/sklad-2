@@ -181,9 +181,9 @@ export const agents = [
         phoneUrl : "",
         region : "Склад каленин колхоз",
         currency:"сом",
-        monthlySales: 37681345,
+        monthlySales: 37979965,
         monthlyCollected: 0,
-        totalDebt: 37681345,
+        totalDebt: 37979965,
         rol: "agent"
     },
 
